@@ -5,6 +5,7 @@ class Solution {
             if(n > 0) countp++;
             if(n < 0) countn++;
         }
-        return Math.max(countp,countn);
+        if(countp > countn) return countp;
+        return countn;
     }
 }
